@@ -1,10 +1,14 @@
 # TipsFitExpress
 
-Landing page estatica para vender el producto digital **Menu Mensual para bajar de peso** con tres bonos gratuitos:
+Landing page estatica para vender el producto digital **30 dias sin harina y sin azucar – menu casero mexicano** (version 2, dic. 2026) con cinco bonos:
 
-1. Tabla de calorias y porciones.
-2. Calculadora de calorias personalizada.
-3. Postres saludables.
+1. Lista del super semana a semana.
+2. Cocina el domingo.
+3. Postres sin harina y sin azucar.
+4. Tabla de calorias y porciones.
+5. Calculadora de calorias.
+
+La version 2 es un solo `index.html` con sus estilos dentro; sus imagenes estan en `assets/landing/v2/`. `src/css/styles.css` y las imagenes anteriores de `assets/landing/` quedaron de la version 1.
 
 La version actual esta en espanol y no usa geolocalizacion, selector de idioma ni checkout inteligente.
 
