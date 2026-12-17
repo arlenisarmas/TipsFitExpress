@@ -181,8 +181,9 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
 @media (max-width:900px){
   .hero .grid{grid-template-columns:1fr;gap:28px}
   .hero .texto{order:2}
-  .hero .portada{order:1;max-width:150px}
-  .sello{width:62px;height:62px;font-size:10px;top:-10px;left:-48px}
+  .hero .portada{order:1;max-width:min(300px,78vw)}
+  .hero .chip{display:table;margin:0 auto}
+  .sello{width:74px;height:74px;font-size:12px;top:-14px;left:-24px}
   .precio{max-width:none}
   .semanas{grid-template-columns:1fr 1fr}
   .galeria{grid-template-columns:1fr 1fr}
@@ -228,7 +229,7 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
     </div>
     <div class="portada">
       <div class="sello">+5<br>BONOS</div>
-      <img src="assets/landing/v2/portada-menu.jpg" alt="Portada del ebook 30 días sin harina y sin azúcar" width="510" height="660">
+      <img src="assets/landing/v2/portada-menu-hd.jpg" alt="Portada del ebook 30 días sin harina y sin azúcar" width="969" height="1254" fetchpriority="high">
     </div>
   </div>
 </header>
