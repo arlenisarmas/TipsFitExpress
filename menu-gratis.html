@@ -38,6 +38,14 @@ h1 .n{color:var(--naranja)}
 .nota{font-size:13px;color:#777;text-align:center;margin-top:10px}
 .ok{display:none;background:var(--verde-claro);color:var(--verde);border-radius:12px;padding:14px 16px;font-weight:600;margin-top:14px;text-align:center}
 .ok.on{display:block}
+.pdf{display:block;text-align:center;margin-top:12px;color:var(--verde);font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--verde);border-radius:12px;padding:13px}
+.pdf:active{transform:scale(.97)}
+.menu{background:var(--crema);padding:48px 0}
+.menu h2{font-size:clamp(26px,4vw,38px);font-weight:900;text-align:center;margin-bottom:8px}
+.menu .ayuda{text-align:center;font-size:14px;color:#666;max-width:560px;margin:0 auto 24px}
+.paginas{max-width:760px;margin:0 auto;display:grid;gap:18px}
+.paginas img{width:100%;border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.12);background:#fff}
+.menu .btn{max-width:420px;margin:28px auto 0}
 .mas{background:var(--verde);color:#fff;padding:56px 0;text-align:center}
 .mas h2{color:#fff;font-size:clamp(28px,4.4vw,42px);font-weight:900;margin-bottom:10px}
 .mas p{max-width:620px;margin:0 auto 22px;font-size:17px;opacity:.95}
@@ -70,12 +78,28 @@ footer b{color:#fff;font-size:18px;display:block;margin-bottom:6px}
         <li>Ingredientes y cantidades para 1 persona</li>
         <li>PDF para tu celular o para imprimir</li>
       </ul>
-      <a class="btn" id="descargar" href="descargas/Menu-Semana-2-Gratis-Tips-Fit-Express.pdf" download>Descargar mi menú gratis</a>
-      <p class="nota">Sin registrarte · Descarga inmediata</p>
-      <p class="ok" id="ok">✅ ¡Listo! Tu menú se está descargando. En unos segundos te mostramos el menú completo de 30 días…</p>
+      <a class="btn" href="#menu">Ver mi menú gratis</a>
+      <a class="pdf" href="descargas/Menu-Semana-2-Gratis-Tips-Fit-Express.pdf" target="_blank" rel="noopener">⬇ Descargar en PDF</a>
+      <p class="nota">Sin registrarte · Gratis</p>
     </div>
   </div>
 </header>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2>Tu menú de la semana 2</h2>
+    <p class="ayuda">Desliza para verlo completo. Para guardarlo en tu celular, mantén presionada cada página y elige “Descargar imagen”, o toca “Descargar en PDF”.</p>
+    <div class="paginas">
+      <img src="assets/landing/v2/gratis/pagina-1.jpg" alt="Menú gratis semana 2, página 1" width="1020" height="1320" loading="lazy">
+      <img src="assets/landing/v2/gratis/pagina-2.jpg" alt="Menú gratis semana 2, página 2" width="1020" height="1320" loading="lazy">
+      <img src="assets/landing/v2/gratis/pagina-3.jpg" alt="Menú gratis semana 2, página 3" width="1020" height="1320" loading="lazy">
+      <img src="assets/landing/v2/gratis/pagina-4.jpg" alt="Menú gratis semana 2, página 4" width="1020" height="1320" loading="lazy">
+      <img src="assets/landing/v2/gratis/pagina-5.jpg" alt="Menú gratis semana 2, página 5" width="1020" height="1320" loading="lazy">
+      <img src="assets/landing/v2/gratis/pagina-6.jpg" alt="Menú gratis semana 2, página 6" width="1020" height="1320" loading="lazy">
+    </div>
+    <a class="pdf" style="max-width:420px;margin:22px auto 0" href="descargas/Menu-Semana-2-Gratis-Tips-Fit-Express.pdf" target="_blank" rel="noopener">⬇ Descargar en PDF</a>
+  </div>
+</section>
 
 <section class="mas">
   <div class="wrap">
@@ -88,14 +112,5 @@ footer b{color:#fff;font-size:18px;display:block;margin-bottom:6px}
 
 <footer><b>TIPS FIT EXPRESS</b>Hazlo simple. Hazlo por ti.<br>Contenido educativo e informativo. No reemplaza una evaluación médica o nutricional profesional.</footer>
 
-<script>
-{
-  const b=document.getElementById('descargar'),ok=document.getElementById('ok');
-  b.addEventListener('click',()=>{
-    ok.classList.add('on');
-    setTimeout(()=>{location.href='/'},3500);
-  });
-}
-</script>
 </body>
 </html>
