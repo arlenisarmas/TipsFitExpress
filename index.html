@@ -261,7 +261,7 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
         <div class="monto">US$ 9,99</div>
         <div class="det">Pago único • Acceso inmediato<br>Ebook de 39 páginas + 5 bonos</div>
         <a class="btn" href="#oferta">Quiero mi menú ahora</a>
-        <div class="seg">🔒 Pago seguro con Hotmart • Garantía de 15 días</div>
+        <div class="seg">🔒 Pago seguro con Hotmart • Acceso inmediato</div>
       </div>
     </div>
     <div class="portada">
@@ -463,19 +463,6 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
   </div>
 </section>
 
-<!-- GARANTIA -->
-<section>
-  <div class="wrap">
-    <div class="garantia">
-      <div class="escudo"><b>15</b><span>DÍAS</span></div>
-      <div>
-        <h3>Garantía de 15 días</h3>
-        <p>Si el menú no es para ti, pides el reembolso desde Hotmart dentro de los 15 días y te devuelven tu dinero. Sin preguntas.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FAQ -->
 <section style="padding-top:0">
   <div class="wrap">
@@ -488,7 +475,6 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
       <details><summary>¿Necesito ingredientes especiales?</summary><p>No. Todo se consigue en el mercado o el súper: pollo, carne, verduras, frijoles, huevo, aguacate…</p></details>
       <details><summary>¿Sirve para toda la familia?</summary><p>Sí. Las porciones son para 1 persona; si cocinas para más, multiplicas las cantidades.</p></details>
       <details><summary>¿Reemplaza a un nutriólogo?</summary><p>No. Es una guía general de organización. Si tienes diabetes, estás embarazada o tomas medicamentos, consulta a tu médico antes de cambiar tu alimentación.</p></details>
-      <details><summary>¿Y si no me gusta?</summary><p>Tienes 15 días de garantía para pedir el reembolso desde Hotmart.</p></details>
     </div>
     <div style="max-width:420px;margin:32px auto 0"><a class="btn" href="#oferta">Quiero empezar mis 30 días</a></div>
   </div>
@@ -517,7 +503,7 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
 
 document.documentElement.classList.add('js');
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('visible');io.unobserve(t);setTimeout(()=>{t.style.transitionDelay='';t.classList.remove('aparece','visible')},1000)}}),{threshold:.15}):null;
-document.querySelectorAll('.post,.perfil,.bono,.sem,.galeria figure,.prob div,.sino>div,.quien>div,.caja,.garantia,.faq details').forEach((el,i)=>{if(!io)return;el.classList.add('aparece');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+document.querySelectorAll('.post,.perfil,.bono,.sem,.galeria figure,.prob div,.sino>div,.quien>div,.caja,.faq details').forEach((el,i)=>{if(!io)return;el.classList.add('aparece');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
 const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
 document.querySelectorAll('.galeria img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on')}));
 lb.addEventListener('click',()=>lb.classList.remove('on'));
