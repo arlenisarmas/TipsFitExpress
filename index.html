@@ -67,6 +67,36 @@ section{padding:64px 0}
 .prueba span{font-size:14px;opacity:.9}
 .prueba p{text-align:center;margin-top:22px;font-size:15px;opacity:.95}
 
+/* TikTok */
+.tiktok{padding:56px 0;background:#fff}
+.perfil{display:flex;gap:22px;align-items:center;max-width:760px;margin:0 auto 28px;background:#121212;color:#fff;border-radius:22px;padding:22px 26px}
+.perfil img{width:92px;height:92px;border-radius:50%;flex:none;border:3px solid #fff}
+.perfil h3{color:#fff;font-size:24px;line-height:1.1}
+.perfil .arroba{color:#aaa;font-size:14px}
+.perfil .nums{display:flex;gap:22px;margin:8px 0 6px}
+.perfil .nums b{display:block;font-size:20px;font-weight:800;line-height:1}
+.perfil .nums span{font-size:12px;color:#aaa}
+.perfil p{font-size:14px;color:#ddd;margin:0}
+.perfil a{margin-left:auto;flex:none;background:#fe2c55;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:10px;font-size:14px;transition:transform .15s}
+.perfil a:hover{transform:scale(1.05)}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:0 auto}
+.post{display:block;text-decoration:none;color:inherit;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.1);transition:transform .25s,box-shadow .25s}
+.post .foto{position:relative}
+.post img{width:100%;aspect-ratio:1;object-fit:cover}
+.post .vistas{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-weight:800;font-size:15px;padding:4px 10px;border-radius:8px}
+.post .txt{padding:12px 14px;font-size:14px;font-weight:600;color:var(--verde)}
+.post .txt span{display:block;font-weight:400;font-size:12.5px;color:#777}
+@media (hover:hover){.post:hover{transform:translateY(-8px);box-shadow:0 18px 36px rgba(0,0,0,.16)}}
+.post:active{transform:scale(.97)}
+@media (max-width:620px){
+  .perfil{flex-wrap:wrap;justify-content:center;text-align:center;padding:20px}
+  .perfil .nums{justify-content:center}
+  .perfil a{margin:4px auto 0}
+  .posts{grid-template-columns:1fr 1fr}
+  .posts .post:last-child{grid-column:1/-1}
+  .posts .post:last-child img{aspect-ratio:16/10;object-position:top}
+}
+
 /* Problema */
 .prob{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:860px;margin:0 auto}
 .prob div{background:#fff7f2;border:1px solid #ffd9c4;border-radius:14px;padding:18px 20px;font-weight:500}
@@ -245,13 +275,36 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
 <div class="prueba">
   <div class="wrap">
     <div class="grid">
-      <div><b>+70 mil</b><span>vistas de la semana 2 en TikTok</span></div>
-      <div><b>+2.500</b><span>mujeres la guardaron para su semana</span></div>
-      <div><b>30 días</b><span>de comida casera planeada</span></div>
+      <div><b>166 mil</b><span>seguidores en TikTok</span></div>
+      <div><b>11,5 M</b><span>vistas en un solo post</span></div>
+      <div><b>+329 mil</b><span>mujeres lo guardaron</span></div>
     </div>
     <p>“Qué comidas más completas y llenas de sabor y color” — comentario en TikTok 💚</p>
   </div>
 </div>
+
+<!-- TIKTOK -->
+<section class="tiktok">
+  <div class="wrap">
+    <h2>Somos <span class="n">@tipsfitexpress</span> de TikTok</h2>
+    <p class="sub">La misma cuenta de los menús que ves todos los días. Este es el menú completo que nos piden en los comentarios.</p>
+    <div class="perfil">
+      <img src="assets/landing/v2/tiktok-perfil.png" alt="Foto de perfil de Tips Fit Express">
+      <div>
+        <h3>Tips Fit Express</h3>
+        <div class="arroba">@tipsfitexpress</div>
+        <div class="nums"><div><b>166 mil</b><span>Seguidores</span></div><div><b>1 mill.</b><span>Me gusta</span></div></div>
+        <p>Recetas rápidas para mujeres ocupadas 🥑</p>
+      </div>
+      <a href="https://www.tiktok.com/@tipsfitexpress" target="_blank" rel="noopener">Ver en TikTok</a>
+    </div>
+    <div class="posts">
+      <a class="post" href="https://www.tiktok.com/@tipsfitexpress" target="_blank" rel="noopener"><div class="foto"><img src="assets/landing/v2/tiktok-post-1.jpg" alt="Post 7 días sin harina y sin azúcar"><span class="vistas">▶ 11,5 M</span></div><div class="txt">7 días sin harina y sin azúcar<span>421 mil me gusta · 329 mil guardados</span></div></a>
+      <a class="post" href="https://www.tiktok.com/@tipsfitexpress" target="_blank" rel="noopener"><div class="foto"><img src="assets/landing/v2/tiktok-post-2.jpg" alt="Post 5 almuerzos menú semanal"><span class="vistas">▶ 7,9 M</span></div><div class="txt">5 almuerzos – menú semanal<span>184 mil me gusta · 99 mil guardados</span></div></a>
+      <a class="post" href="https://www.tiktok.com/@tipsfitexpress" target="_blank" rel="noopener"><div class="foto"><img src="assets/landing/v2/tiktok-post-3.jpg" alt="Post 7 días semana 2 almuerzos"><span class="vistas">▶ 72 mil</span></div><div class="txt">7 días – Semana 2<span>2.700 me gusta en una semana</span></div></a>
+    </div>
+  </div>
+</section>
 
 <!-- PROBLEMA -->
 <section>
@@ -464,7 +517,7 @@ footer small{display:block;max-width:640px;margin:16px auto 0;opacity:.75;font-s
 
 document.documentElement.classList.add('js');
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('visible');io.unobserve(t);setTimeout(()=>{t.style.transitionDelay='';t.classList.remove('aparece','visible')},1000)}}),{threshold:.15}):null;
-document.querySelectorAll('.bono,.sem,.galeria figure,.prob div,.sino>div,.quien>div,.caja,.garantia,.faq details').forEach((el,i)=>{if(!io)return;el.classList.add('aparece');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+document.querySelectorAll('.post,.perfil,.bono,.sem,.galeria figure,.prob div,.sino>div,.quien>div,.caja,.garantia,.faq details').forEach((el,i)=>{if(!io)return;el.classList.add('aparece');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
 const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
 document.querySelectorAll('.galeria img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on')}));
 lb.addEventListener('click',()=>lb.classList.remove('on'));
